@@ -79,6 +79,15 @@
           "executables": {
             "llama-server": "llama-server.exe"
           }
+        },
+        "windows-x86_64-vulkan": {
+          "version": "1.0.0",
+          "path": "windows-x86_64-vulkan/llama.cpp-1.0.0-windows-x86_64-vulkan.tar.gz",
+          "size": 25029490,
+          "sha256": "914a15ab1e69787b07efffae205c728b20eed6ac10259b37f214c39fbbe83996",
+          "executables": {
+            "llama-server": "llama-server.exe"
+          }
         }
       }
     },
@@ -118,6 +127,15 @@
           "executables": {
             "sd-cli": "sd-cli"
           }
+        },
+        "windows-x86_64-vulkan": {
+          "version": "master-1127-79dc7ca",
+          "path": "windows-x86_64-vulkan/stable-diffusion.cpp-master-1127-79dc7ca-windows-x86_64-vulkan.tar.gz",
+          "size": 38361409,
+          "sha256": "a78fe81e42d3a99bfe3beab69120b651578656734684649676f101aea76fbe76",
+          "executables": {
+            "sd-cli": "sd-cli.exe"
+          }
         }
       }
     },
@@ -148,6 +166,15 @@
           "path": "windows-x86_64-cpu/acestep.cpp-973517b-windows-x86_64-cpu.tar.gz",
           "size": 6935936,
           "sha256": "ac30d6246f6b94946e16d34242f397cc845da8ca043f0dc7c7495b69c634beb0",
+          "executables": {
+            "ace-server": "ace-server.exe"
+          }
+        },
+        "windows-x86_64-vulkan": {
+          "version": "973517b",
+          "path": "windows-x86_64-vulkan/acestep.cpp-973517b-windows-x86_64-vulkan.tar.gz",
+          "size": 20094090,
+          "sha256": "c07e78f1ef94a940b73fedde787c3ab7f6150049232f4a1e93a59cf958fba3cb",
           "executables": {
             "ace-server": "ace-server.exe"
           }
