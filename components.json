@@ -13,6 +13,15 @@
           "executables": {
             "git": "launcher/git"
           }
+        },
+        "windows-x86_64-cpu": {
+          "version": "2.56.1",
+          "path": "windows-x86_64-cpu/git-2.56.1-windows-x86_64-cpu.tar.gz",
+          "size": 41440562,
+          "sha256": "503758bd01a2613142d263e2d7a4776304cbbc30e0a29a18bb1ce7f3b9284692",
+          "executables": {
+            "git": "cmd/git.exe"
+          }
         }
       }
     },
@@ -27,6 +36,15 @@
           "sha256": "1fa2c361e8b699ade5d9c791801bf56aa5a58dedc9ea026ae42dc0111f9f84e2",
           "executables": {
             "whisper-cli": "whisper-cli"
+          }
+        },
+        "windows-x86_64-cpu": {
+          "version": "1.9.5",
+          "path": "windows-x86_64-cpu/whisper.cpp-1.9.5-windows-x86_64-cpu.tar.gz",
+          "size": 6182913,
+          "sha256": "0eae533830191e82bba6ae2a8d368cffb4b5ced9226be22fbf8b3727c594d0a5",
+          "executables": {
+            "whisper-cli": "whisper-cli.exe"
           }
         }
       }
@@ -52,6 +70,15 @@
           "executables": {
             "llama-server": "llama-server"
           }
+        },
+        "windows-x86_64-cpu": {
+          "version": "1.0.0",
+          "path": "windows-x86_64-cpu/llama.cpp-1.0.0-windows-x86_64-cpu.tar.gz",
+          "size": 11928947,
+          "sha256": "11638fc40deeb7eee54c307eb26235ae61758e3cf398329fc6ae41f480a48708",
+          "executables": {
+            "llama-server": "llama-server.exe"
+          }
         }
       }
     },
@@ -66,6 +93,15 @@
           "sha256": "9d821bb35e6fce17c2256a0c897f3e294314ca42941f355fe8bda6000b1e64a9",
           "executables": {
             "tesseract": "tesseract"
+          }
+        },
+        "windows-x86_64-cpu": {
+          "version": "5.5.3",
+          "path": "windows-x86_64-cpu/tesseract-5.5.3-windows-x86_64-cpu.tar.gz",
+          "size": 23805221,
+          "sha256": "d8e6d40221aba16ed822308c5ea656708f2ae65a89a9f9d6c1da0eaa26c5d62d",
+          "executables": {
+            "tesseract": "tesseract.exe"
           }
         }
       }
@@ -105,6 +141,15 @@
           "sha256": "c1da76223507a3e5d57b8a0ffae546bd44fa4449c2e8ca5fd947efcd10e45567",
           "executables": {
             "ace-server": "ace-server"
+          }
+        },
+        "windows-x86_64-cpu": {
+          "version": "973517b",
+          "path": "windows-x86_64-cpu/acestep.cpp-973517b-windows-x86_64-cpu.tar.gz",
+          "size": 6935936,
+          "sha256": "ac30d6246f6b94946e16d34242f397cc845da8ca043f0dc7c7495b69c634beb0",
+          "executables": {
+            "ace-server": "ace-server.exe"
           }
         }
       }
