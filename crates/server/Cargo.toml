@@ -1,0 +1,67 @@
+[package]
+name = "linden-server"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+
+# The core service. Hosts start it as `linden-core`.
+[[bin]]
+name = "linden-core"
+path = "src/main.rs"
+
+# Platform capabilities chosen at build time. `coding` is everything that works on the user's files and programs:
+# file and shell tools, folder-bound (work) conversations, terminals, Git, change review and revert, file browsing and
+# moving conversations between folders. `local-mcp` starts MCP services as local processes. Desktop Unter den Linden builds
+# both (the default); a chat-only platform (mobile, Linden Media) builds with `--no-default-features` and adds back
+# what it needs, e.g. `--features local-mcp` on desktop. See docs/spec/platform-capabilities.zh-CN.md.
+[features]
+default = ["coding", "local-mcp"]
+coding = ["linden-core/desktop", "dep:linden-desktop-tools", "local-mcp"]
+local-mcp = ["linden-mcp-config/desktop-stdio", "linden-mcp-runtime/desktop-stdio"]
+
+[dependencies]
+linden-tool-api.workspace = true
+axum = { workspace = true, features = ["http1", "tokio", "ws"] }
+base64.workspace = true
+cap-std.workspace = true
+futures-util.workspace = true
+httpdate.workspace = true
+jsonc-parser = { version = "0.34.0", features = ["serde"] }
+chrono = "0.4.42"
+regex.workspace = true
+url.workspace = true
+linden-executor.workspace = true
+linden-core = { path = "../engine", default-features = false, features = ["chat"] }
+linden-desktop-tools = { workspace = true, optional = true }
+linden-feature-compaction.workspace = true
+linden-feature-document.workspace = true
+linden-feature-memory.workspace = true
+linden-model-adapter.workspace = true
+linden-model-http.workspace = true
+linden-mcp-config.workspace = true
+linden-mcp-import.workspace = true
+linden-mcp-runtime.workspace = true
+linden-mcp-tool-bridge.workspace = true
+linden-protocol.workspace = true
+linden-session-store.workspace = true
+linden-skills.workspace = true
+linden-tool-router.workspace = true
+rmcp.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha1 = "0.10.7"
+tempfile.workspace = true
+tokio = { workspace = true, features = ["io-util", "macros", "net", "rt-multi-thread", "signal", "sync", "time"] }
+tokio-util.workspace = true
+uuid.workspace = true
+zip.workspace = true
+
+[target.'cfg(unix)'.dependencies]
+libc.workspace = true
+
+[dev-dependencies]
+rusqlite.workspace = true
+reqwest = { workspace = true, features = ["json"] }
+tower = "0.5.3"
+rmcp = { workspace = true, features = ["server", "macros", "transport-streamable-http-server"] }

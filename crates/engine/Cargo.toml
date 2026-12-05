@@ -1,0 +1,28 @@
+[package]
+name = "linden-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+description = "Session-scoped local tool assembly for Linden Core: memory, web fetch, questions, skills, and (desktop) file and shell tools"
+
+# `chat` is what every platform gets. `desktop` adds file and shell tools; a chat-only build does not link them.
+[features]
+default = ["desktop"]
+chat = []
+desktop = ["chat", "dep:linden-desktop-tools"]
+
+[dependencies]
+linden-tool-api.workspace = true
+linden-desktop-tools = { workspace = true, optional = true }
+linden-feature-memory.workspace = true
+linden-protocol.workspace = true
+linden-tool-router.workspace = true
+linden-webfetch.workspace = true
+serde_json.workspace = true
+tokio = { workspace = true, features = ["macros", "rt", "time"] }
+
+[dev-dependencies]
+linden-feature-document.workspace = true
+tempfile.workspace = true
+tokio = { workspace = true, features = ["macros", "rt-multi-thread", "net"] }

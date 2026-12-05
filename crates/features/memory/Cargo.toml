@@ -1,0 +1,20 @@
+[package]
+name = "linden-feature-memory"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Linden memory store and Markdown import/export"
+license = "MIT"
+
+[dependencies]
+linden-tool-api.workspace = true
+linden-protocol.workspace = true
+linden-tool-router.workspace = true
+chrono = "0.4.45"
+regex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

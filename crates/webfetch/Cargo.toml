@@ -1,0 +1,15 @@
+[package]
+name = "linden-webfetch"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+description = "SSRF-guarded standalone web content fetch backend for Linden Core"
+
+[dependencies]
+reqwest.workspace = true
+tokio = { workspace = true, features = ["net", "time"] }
+url.workspace = true
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["macros", "rt-multi-thread", "net", "io-util", "sync", "time"] }

@@ -1,0 +1,61 @@
+name: Core platform builds
+
+on:
+  push:
+    branches: [dev]
+  pull_request:
+    branches: [dev]
+  workflow_dispatch:
+
+jobs:
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+          - os: windows-2025
+          - os: macos-15
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: '1.99.1'
+      - name: Build independent desktop core
+        run: cargo build --locked --release -p linden-server --bin linden-core
+
+  android-chat:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: '1.99.1'
+          targets: aarch64-linux-android
+      - uses: android-actions/setup-android@v3
+      - name: Install Android NDK
+        run: sdkmanager 'ndk;30.0.16248370'
+      - name: Build mobile chat core and service without coding tools
+        shell: bash
+        run: |
+          ndk="$ANDROID_HOME/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin"
+          export CC_aarch64_linux_android="$ndk/aarch64-linux-android21-clang"
+          export AR_aarch64_linux_android="$ndk/llvm-ar"
+          export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$CC_aarch64_linux_android"
+          cargo build --locked --release -p linden-core --no-default-features --features chat --target aarch64-linux-android
+          cargo build --locked --release -p linden-server --bin linden-core --no-default-features --target aarch64-linux-android
+          bash tooling/check-platform-capabilities.sh
+
+  ios-chat:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: '1.99.1'
+          targets: aarch64-apple-ios
+      - name: Build mobile chat core without coding tools
+        run: |
+          cargo build --locked --release -p linden-core --no-default-features --features chat --target aarch64-apple-ios
+          cargo check --locked -p linden-server --no-default-features --target aarch64-apple-ios
