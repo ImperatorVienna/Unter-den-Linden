@@ -1,0 +1,34 @@
+[package]
+name = "linden-mcp-runtime"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "MCP connection, discovery and invocation runtime for Linden Core"
+license = "MIT"
+
+[dependencies]
+futures-util.workspace = true
+async-trait.workspace = true
+axum.workspace = true
+http.workspace = true
+reqwest.workspace = true
+rmcp = { workspace = true, features = ["auth", "client", "elicitation", "macros", "reqwest", "transport-streamable-http-client-reqwest"] }
+serde_json.workspace = true
+thiserror.workspace = true
+tracing = "0.1"
+tokio = { workspace = true, features = ["macros", "net", "rt-multi-thread", "sync", "time"] }
+tokio-util.workspace = true
+url.workspace = true
+uuid.workspace = true
+
+[features]
+default = []
+desktop-stdio = ["rmcp/transport-child-process", "tokio/process"]
+
+[dev-dependencies]
+base64.workspace = true
+sha2.workspace = true
+rmcp = { workspace = true, features = ["server", "macros", "transport-async-rw", "transport-streamable-http-server"] }
+tokio = { workspace = true, features = ["full"] }
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt", "std"] }
+tokio-stream = "0.1"
