@@ -1,0 +1,27 @@
+[package]
+name = "linden-mcp-tool-bridge"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "One-use approval bridge from Linden tool router to the MCP runtime"
+license = "MIT"
+
+[dependencies]
+linden-tool-api.workspace = true
+linden-mcp-runtime.workspace = true
+linden-tool-router.workspace = true
+rmcp.workspace = true
+serde_json.workspace = true
+tokio = { workspace = true, features = ["rt-multi-thread", "sync", "time"] }
+tokio-util.workspace = true
+
+[dev-dependencies]
+linden-session-store.workspace = true
+linden-executor.workspace = true
+linden-mcp-config.workspace = true
+linden-mcp-import.workspace = true
+linden-model-http.workspace = true
+linden-protocol.workspace = true
+axum.workspace = true
+rmcp = { workspace = true, features = ["server", "macros", "transport-streamable-http-server"] }
+tokio = { workspace = true, features = ["macros", "rt-multi-thread", "net"] }

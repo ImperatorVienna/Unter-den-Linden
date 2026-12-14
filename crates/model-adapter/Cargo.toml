@@ -1,0 +1,25 @@
+[package]
+name = "linden-model-adapter"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+description = "Executor adapter for streamed gateway models and explicit history projection"
+
+[dependencies]
+base64.workspace = true
+linden-executor.workspace = true
+linden-model-http.workspace = true
+linden-feature-compaction.workspace = true
+linden-protocol.workspace = true
+linden-session-store.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+url.workspace = true
+tokio = { workspace = true, features = ["rt", "time"] }
+tokio-util = { workspace = true, features = ["rt"] }
+
+[dev-dependencies]
+axum.workspace = true
+tempfile.workspace = true
+tokio = { workspace = true, features = ["macros", "rt-multi-thread", "time", "net"] }

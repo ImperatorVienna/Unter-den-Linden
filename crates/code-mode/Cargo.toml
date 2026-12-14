@@ -1,0 +1,11 @@
+[package]
+name = "linden-code-mode"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+description = "Bounded JavaScript code mode with explicit tool capabilities"
+
+[dependencies]
+rquickjs = { version = "=0.14.0", default-features = false, features = ["std"] }
+serde_json.workspace = true

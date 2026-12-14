@@ -1,0 +1,17 @@
+[package]
+name = "linden-tool-router"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Fail-closed registered tool routing and approval boundary for Linden Core"
+license = "MIT"
+
+[dependencies]
+linden-tool-api.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+linden-session-store.workspace = true
+linden-executor.workspace = true
+linden-protocol.workspace = true
+tempfile.workspace = true

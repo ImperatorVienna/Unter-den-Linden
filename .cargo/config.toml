@@ -1,0 +1,5 @@
+# The desktop host passes the Git executable it manages as `npm_config_git`; the core never searches PATH for it.
+# Tests and local runs started by Cargo get the system Git as a stand-in. A value already set in the environment
+# (as the host and CI provide) takes precedence.
+[env]
+npm_config_git = { value = "/usr/bin/git", force = false }

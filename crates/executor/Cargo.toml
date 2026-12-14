@@ -1,0 +1,17 @@
+[package]
+name = "linden-executor"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Durable session step and tool orchestration for the Linden Rust core"
+license = "MIT"
+
+[dependencies]
+linden-tool-api.workspace = true
+linden-session-store.workspace = true
+linden-feature-compaction.workspace = true
+linden-protocol.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

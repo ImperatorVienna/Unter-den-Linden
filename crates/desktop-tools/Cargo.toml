@@ -1,0 +1,26 @@
+[package]
+name = "linden-desktop-tools"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+description = "Workspace-scoped desktop file tools for Linden Core"
+
+[dependencies]
+linden-tool-api.workspace = true
+linden-feature-document.workspace = true
+linden-protocol.workspace = true
+linden-tool-router.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+glob = "0.3.4"
+regex.workspace = true
+cap-std.workspace = true
+fastrand.workspace = true
+same-file.workspace = true
+
+[target.'cfg(unix)'.dependencies]
+libc.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
