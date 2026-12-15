@@ -9,11 +9,15 @@
       "tier": "light",
       "label": {
         "en": "Small Q5",
+        "de": "Small Q5",
+        "ja": "Small Q5",
         "zh": "Small Q5",
         "zht": "Small Q5"
       },
       "description": {
         "en": "Multilingual transcription with lower storage and memory use. Recommended for everyday dictation.",
+        "de": "Mehrsprachige Transkription mit geringem Speicherbedarf. Empfohlen für die alltägliche Spracheingabe.",
+        "ja": "多言語の文字起こしに対応し、保存容量とメモリの使用量を抑えられます。日常的な音声入力におすすめです。",
         "zh": "多语言转写，存储与内存占用更低，适合日常语音输入，默认推荐。",
         "zht": "多語言轉寫，儲存與記憶體占用更低，適合日常語音輸入，預設推薦。"
       },
@@ -35,11 +39,15 @@
       "tier": "enhanced",
       "label": {
         "en": "Large-v3-Turbo Q5",
+        "de": "Large-v3-Turbo Q5",
+        "ja": "Large-v3-Turbo Q5",
         "zh": "Large-v3-Turbo Q5",
         "zht": "Large-v3-Turbo Q5"
       },
       "description": {
         "en": "Multilingual transcription, including Cantonese, focused on recognition quality. Needs more memory and storage.",
+        "de": "Mehrsprachige Transkription einschließlich Kantonesisch mit Schwerpunkt auf Erkennungsqualität. Benötigt mehr Arbeitsspeicher und Speicherplatz.",
+        "ja": "広東語を含む多言語の文字起こしに対応し、認識精度を重視します。より多くのメモリと保存容量が必要です。",
         "zh": "多语言转写，支持粤语，更侧重识别质量，内存与存储需求更高。",
         "zht": "多語言轉寫，支援粵語，更側重辨識品質，記憶體與儲存需求更高。"
       },
@@ -61,11 +69,15 @@
       "tier": "light",
       "label": {
         "en": "Qwen3 1.7B Q8_0",
+        "de": "Qwen3 1.7B Q8_0",
+        "ja": "Qwen3 1.7B Q8_0",
         "zh": "Qwen3 1.7B Q8_0",
         "zht": "Qwen3 1.7B Q8_0"
       },
       "description": {
         "en": "Small text model for local context compaction; runs on most devices.",
+        "de": "Kleines Textmodell für lokale Zusammenfassungen; läuft auf den meisten Geräten.",
+        "ja": "ローカルでの要約に使う小型のテキストモデルです。ほとんどの端末で動作します。",
         "zh": "用于本地摘要写作的小型文本模型，大多数设备都能运行。",
         "zht": "用於本機摘要寫作的小型文字模型，大多數裝置都能執行。"
       },
@@ -89,11 +101,15 @@
       "tier": "enhanced",
       "label": {
         "en": "Qwen3 4B Q4_K_M",
+        "de": "Qwen3 4B Q4_K_M",
+        "ja": "Qwen3 4B Q4_K_M",
         "zh": "Qwen3 4B Q4_K_M",
         "zht": "Qwen3 4B Q4_K_M"
       },
       "description": {
         "en": "Larger text model for local context compaction with better summaries; needs more memory.",
+        "de": "Größeres Textmodell für lokale Zusammenfassungen mit besserer Qualität; benötigt mehr Arbeitsspeicher.",
+        "ja": "ローカルでの要約に使う、より大きなテキストモデルです。要約の品質が向上しますが、より多くのメモリが必要です。",
         "zh": "用于本地摘要写作的较大文本模型，摘要质量更好，需要更多内存。",
         "zht": "用於本機摘要寫作的較大文字模型，摘要品質更好，需要更多記憶體。"
       },
@@ -117,11 +133,15 @@
       "tier": "light",
       "label": {
         "en": "DeepSeek-V4-Pro Qwen3.5 4B Heretic Q4_K_M",
+        "de": "DeepSeek-V4-Pro Qwen3.5 4B Heretic Q4_K_M",
+        "ja": "DeepSeek-V4-Pro Qwen3.5 4B Heretic Q4_K_M",
         "zh": "DeepSeek-V4-Pro Qwen3.5 4B Heretic Q4_K_M",
         "zht": "DeepSeek-V4-Pro Qwen3.5 4B Heretic Q4_K_M"
       },
       "description": {
         "en": "Community fine-tune of Qwen3.5 4B, distilled from DeepSeek-V4-Pro math and science answers. Refusals removed (Heretic): it answers almost every request, refusing 5 of 100 in the author's test, including ones the original declines. Stronger reasoning for its size; runs on most devices.",
+        "de": "Community-Fine-Tuning von Qwen3.5 4B, destilliert aus Mathematik- und Naturwissenschaftsantworten von DeepSeek-V4-Pro. Die Ablehnungen wurden entfernt (Heretic): Im Test des Autors wurden nur 5 von 100 Anfragen abgelehnt, darunter auch solche, die das Original ablehnt. Stärkeres Schlussfolgern bei dieser Modellgröße; läuft auf den meisten Geräten.",
+        "ja": "DeepSeek-V4-Pro の数学・科学分野の回答から蒸留した、Qwen3.5 4B のコミュニティによる微調整版です。拒否応答を除去した Heretic 版で、作者のテストでは 100 件中 5 件のみ拒否しました。元のモデルが拒否する要求にも回答します。同規模で推論性能が高く、ほとんどの端末で動作します。",
         "zh": "Qwen3.5 4B 的社区微调版，用 DeepSeek-V4-Pro 的数学与理科回答蒸馏。已去除拒答（Heretic）：几乎有问必答，作者测试 100 条请求仅拒答 5 条，原模型会拒绝的请求也会回答。同等体积下推理更强，大多数设备都能运行。",
         "zht": "Qwen3.5 4B 的社群微調版，以 DeepSeek-V4-Pro 的數學與理科回答蒸餾。已移除拒答（Heretic）：幾乎有問必答，作者測試 100 條請求僅拒答 5 條，原模型會拒絕的請求也會回答。同等體積下推理更強，大多數裝置都能執行。"
       },
@@ -152,11 +172,15 @@
       "tier": "enhanced",
       "label": {
         "en": "DeepSeek-V4-Pro Qwen3.5 9B Heretic Q4_K_M",
+        "de": "DeepSeek-V4-Pro Qwen3.5 9B Heretic Q4_K_M",
+        "ja": "DeepSeek-V4-Pro Qwen3.5 9B Heretic Q4_K_M",
         "zh": "DeepSeek-V4-Pro Qwen3.5 9B Heretic Q4_K_M",
         "zht": "DeepSeek-V4-Pro Qwen3.5 9B Heretic Q4_K_M"
       },
       "description": {
         "en": "Community fine-tune of Qwen3.5 9B, distilled from DeepSeek-V4-Pro math and science answers. Refusals removed (Heretic): it answers almost every request, refusing 3 of 100 in the author's test, including ones the original declines. Better quality than the 4B version; needs more memory.",
+        "de": "Community-Fine-Tuning von Qwen3.5 9B, destilliert aus Mathematik- und Naturwissenschaftsantworten von DeepSeek-V4-Pro. Die Ablehnungen wurden entfernt (Heretic): Im Test des Autors wurden nur 3 von 100 Anfragen abgelehnt, darunter auch solche, die das Original ablehnt. Höhere Qualität als die 4B-Version; benötigt mehr Arbeitsspeicher.",
+        "ja": "DeepSeek-V4-Pro の数学・科学分野の回答から蒸留した、Qwen3.5 9B のコミュニティによる微調整版です。拒否応答を除去した Heretic 版で、作者のテストでは 100 件中 3 件のみ拒否しました。元のモデルが拒否する要求にも回答します。4B 版より高品質ですが、より多くのメモリが必要です。",
         "zh": "Qwen3.5 9B 的社区微调版，用 DeepSeek-V4-Pro 的数学与理科回答蒸馏。已去除拒答（Heretic）：几乎有问必答，作者测试 100 条请求仅拒答 3 条，原模型会拒绝的请求也会回答。质量高于 4B 版，需要更多内存。",
         "zht": "Qwen3.5 9B 的社群微調版，以 DeepSeek-V4-Pro 的數學與理科回答蒸餾。已移除拒答（Heretic）：幾乎有問必答，作者測試 100 條請求僅拒答 3 條，原模型會拒絕的請求也會回答。品質高於 4B 版，需要更多記憶體。"
       },
@@ -187,11 +211,15 @@
       "tier": "enhanced",
       "label": {
         "en": "Qwen-Image 2.1 Q4_K",
+        "de": "Qwen-Image 2.1 Q4_K",
+        "ja": "Qwen-Image 2.1 Q4_K",
         "zh": "Qwen-Image 2.1 Q4_K",
         "zht": "Qwen-Image 2.1 Q4_K"
       },
       "description": {
         "en": "Quantized original Qwen-Image 2.1 for local image generation. About 9.9 GB to download; 24 GB system RAM recommended. Qwen Research license.",
+        "de": "Quantisierte Gewichte des ursprünglichen Qwen-Image 2.1 für die lokale Bilderzeugung. Download etwa 9,9 GB; 24 GB Arbeitsspeicher empfohlen. Qwen Research-Lizenz.",
+        "ja": "オリジナルの Qwen-Image 2.1 の量子化重みを使い、ローカルで画像を生成します。ダウンロードは約 9.9 GB、システムメモリは 24 GB を推奨します。Qwen Research ライセンスに従います。",
         "zh": "原版 Qwen-Image 2.1 量化权重用于本地生图。下载约 9.9 GB，建议 24 GB 系统内存。遵循 Qwen Research 许可。",
         "zht": "原版 Qwen-Image 2.1 量化權重用於本機生圖。下載約 9.9 GB，建議 24 GB 系統記憶體。遵循 Qwen Research 授權。"
       },
@@ -242,11 +270,15 @@
       "tier": "enhanced",
       "label": {
         "en": "MiniMax H3 FL2VA Pruned Q4_K_M",
+        "de": "MiniMax H3 FL2VA Pruned Q4_K_M",
+        "ja": "MiniMax H3 FL2VA Pruned Q4_K_M",
         "zh": "MiniMax H3 FL2VA Pruned Q4_K_M",
         "zht": "MiniMax H3 FL2VA Pruned Q4_K_M"
       },
       "description": {
         "en": "Generates video with stereo audio from text or a starting frame. The complete download is about 22.4 GB. The MiniMax H3 Community License does not permit use or distribution in the EU, UK, US or South Korea; separate authorization is required there.",
+        "de": "Erzeugt Videos mit Stereoton aus Text oder einem Startbild. Der vollständige Download umfasst etwa 22,4 GB. Die MiniMax H3 Community License erlaubt Nutzung oder Verbreitung in der EU, im Vereinigten Königreich, in den USA und in Südkorea nicht; dort ist eine gesonderte Genehmigung erforderlich.",
+        "ja": "テキストまたは開始フレームからステレオ音声付き動画を生成します。完全なダウンロードは約 22.4 GB です。MiniMax H3 Community License は、EU、英国、米国、韓国での利用・配布を許可していません。これらの地域では別途許諾が必要です。",
         "zh": "根据文字或起始画面生成带立体声音频的视频。完整下载约 22.4 GB。MiniMax H3 社区许可不授权在欧盟、英国、美国及韩国使用或分发；这些地区需要另行取得授权。",
         "zht": "根據文字或起始畫面生成附立體聲音訊的影片。完整下載約 22.4 GB。MiniMax H3 社群授權不允許在歐盟、英國、美國及韓國使用或散布；這些地區需要另行取得授權。"
       },
